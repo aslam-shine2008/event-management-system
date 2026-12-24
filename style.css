@@ -1,0 +1,616 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    height: auto;
+}
+
+.header{
+    height: 300px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #21132f;
+}
+
+.h{
+    height: 250px;
+    width: 100%;
+    background-color: #21132f;
+    display: flex;
+    align-items: center;
+}
+
+.logo{
+    height: 250px;
+    width: 30%;
+    float: left;
+    background-color: #21132f;
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+    position:relative;
+    right: 45px;
+}
+
+.logo img{
+    height: 250px;
+    border-radius: 100%; 
+    object-fit: cover; 
+}
+
+.name{
+    height: 250px;
+    width: 70%;
+    float: right;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    right: 90px;
+}
+
+.n{
+    font-size: 85px;
+    font-family: 'Georgia', serif;
+    color: #f5d58a;
+    font-weight: bold;
+    text-shadow: 0px 2px 5px rgba(245,213,138,0.3);
+}
+
+.t{
+    font-size: 22px;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #e8dff0;
+}
+
+.menu{
+    height: 50px;
+    width: 100%;
+    float: left;
+    background-color: #f7f1e5;
+    text-align: center;
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+}
+
+.menu ul{
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    gap: 100px;
+}
+
+.menu ul li{
+    list-style: none;
+    display: inline;
+    position: static;
+}
+
+.menu ul li a{
+    color: #30213b;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu ul li i{
+    color: #b58a42; 
+    font-size: 25px; 
+}
+
+.menu ul li a:hover{
+    color: #b58a42;
+}
+
+
+.footer{
+    height: 100px;
+    width: 100%;
+    background-color: #21132f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.copy{
+    font-size: 20px;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #e8dff0;
+    text-align: center;
+    letter-spacing: 1px;
+    line-height: 25px;
+}
+
+.ficons{
+    position: relative;
+    color: #f5d58a;
+    text-align: center;
+    letter-spacing: 7px;
+    font-size: 25px;
+}
+
+
+.home{
+    height: 500px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    background: linear-gradient(rgba(20,10,30,0.65));
+}
+
+.home-title{
+    height: 100px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+    top: 130px;
+    font-size: 27px;
+    font-family: Georgia, serif;
+    color: #f5d58a;
+}
+
+.home-title p{
+    position: relative;
+    top: 150px;
+    font-size: 19px;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #ffffff;
+}
+
+.home-button{
+    height: 55px;
+    width: 200px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    top: 160px;
+    text-align: center;
+    padding-top: 16px;
+    background-color: #f5d58a;
+    border-radius: 5px;
+}
+
+.home-button a{
+    font-size: 16px;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    color: #21132f;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.home-button:hover{
+    background-color: #ffffff;
+}
+
+
+.welcome{
+    height: 260px;
+    width: 100%;
+    background-color: #f7f1e5;
+}
+
+.welcome-title{
+    height: 70px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+    top: 50px;
+    font-size: 23px;
+    font-family: Georgia, serif;
+    color: #21132f;
+    letter-spacing: 2px;
+}
+
+.welcome-para{
+    height: 110px;
+    width: 75%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    position: relative;
+    top: 55px;
+    font-size: 17px;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #51465b;
+    line-height: 28px;
+}
+
+
+.services{
+    height: 370px;
+    width: 100%;
+    background-color: #ffffff;
+}
+
+
+.services-title{
+    height: 80px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+    top: 35px;
+    font-size: 23px;
+    font-family: Georgia, serif;
+    color: #21132f;
+}
+
+.home-service{
+    height: 200px;
+    width: 30%;
+    float: left;
+    position: relative;
+    top: 50px;
+    left: 50px;
+    background-color: #f7f1e5;
+    border-bottom: 4px solid #b58a42;
+    border-radius: 10px;
+    text-align: center;
+    padding: 15px;
+}
+
+.home-service:hover{
+     box-shadow: 0px 1px 10px black;
+}
+
+.home-service h3{
+    font-size: 22px;
+    font-family: Georgia, serif;
+    color: #21132f;
+    margin-bottom: 20px;
+}
+
+.home-service p{
+    font-size: 16px;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #51465b;
+}
+
+.home-box{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position:relative;
+    right: 50px;
+}
+
+
+.services-page{
+    height: auto;
+    width: 100%;
+    background-color: #e8dff0;
+}
+
+.services-heading{
+    height: 130px;
+    width: 100%;
+    text-align: center;
+    position: relative;
+    top: 25px;
+}
+
+.services-heading h1{
+    font-size: 38px;
+    font-family: Georgia;
+    color: #21132f;
+    letter-spacing: 2px;
+}
+
+.services-heading p{
+    font-size: 17px;
+    font-family: 'Trebuchet MS';
+    color: #b58a42;
+}
+
+
+.services-table{
+    height: auto;
+    width: 1000px;
+    margin: 30px;
+    align-items: center;
+}
+
+.services-table table{
+    height: auto;
+    width: 100%;
+    background-color: white;
+    border: 2px solid #b58a42;
+    border-collapse: collapse;
+    position: relative;
+    left: 100px;
+}
+
+.services-table th{
+    height: auto;
+    background-color: #21132f;
+    color: #f5d58a;
+    font-size: 17px;
+    font-family: 'Trebuchet MS';
+    border: 1px solid #b58a42;
+    padding: 15px;
+}
+
+
+.services-table td{
+    height: auto;
+    text-align: center;
+    font-size: 16px;
+    font-family: 'Trebuchet MS';
+    color: #30213b;
+    border: 1px solid #d6c49e;
+    padding: 15px;
+}
+
+.services-table tr{
+    background-color: #eee6f2;
+}
+
+
+.book-button{
+    height: auto;
+    width: 100%;
+    text-align: center;
+    margin-top: 50px;
+    padding-bottom: 40px;
+}
+
+.book-button a{
+    background-color: #21132f;
+    color: #f5d58a;
+    padding: 13px 35px;
+    text-decoration: none;
+    font-size: 16px;
+    font-family: 'Trebuchet MS';
+    border-radius: 5px;
+}
+
+.book-button a:hover{
+    background-color: #b58a42;
+    color: white;
+}
+
+
+.contact-page{
+    height: 920px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #e8dff0;
+}
+
+.contact-details{
+    height: 300px;
+    width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    top: 45px;
+}
+
+.contact-box{
+    height: 120px;
+    width: 450px;
+    background-color: white;
+    border: 2px solid #b58a42;
+    text-align: center;
+    float: left;
+    margin: 15px;
+}
+
+
+.contact-details h3{
+    font-size: 20px;
+    font-family: Georgia;
+    color: #21132f;
+}
+
+
+.contact-details p{
+    font-size: 16px;
+    font-family: 'Trebuchet MS';
+    color: #30213b;
+}
+
+.contact-map{
+    height: 380px;
+    width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    top: 70px;
+    text-align: center;
+}
+
+.contact-map h2{
+    font-size: 25px;
+    font-family: Georgia;
+    color: #21132f;
+}
+
+.contact-map iframe{
+    width: 100%;
+    height: 350px;
+    border-radius: 12px;
+    position: relative;
+    top: 30px;
+}
+
+
+.about {
+    height: auto;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #e8dff0;
+    padding-bottom: 30px;
+}
+
+.about-content {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #b58a42;
+    margin: 30px auto;
+}
+
+
+.about-image {
+    width: 40%;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-text {
+    width: 60%;
+    font-family: 'Trebuchet MS';
+    color: #30213b;
+}
+
+.about-text h2 {
+    font-size: 24px;
+    color: #21132f;
+    margin-bottom: 10px;
+}
+
+.about-text p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    text-align:justify;
+}
+
+
+.about-mission {
+    width: 90%;
+    margin: 30px auto;
+    display: flex;
+    gap: 20px;
+}
+
+.about-box {
+    width: 50%;
+    padding: 20px;
+    background-color: #21132f;
+    color: white;
+    border: 1px solid #b58a42;
+    text-align: center;
+    font-family: 'Trebuchet MS';
+}
+
+.about-box h2 {
+    color: #f5d58a;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.about-box p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+
+
+.about-gallery {
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #b58a42;
+    text-align: center;
+}
+
+.about-gallery h2 {
+    font-size: 25px;
+    color: #21132f;
+    font-family: 'Trebuchet MS';
+    margin-bottom: 20px;
+}
+
+.about-gallery marquee {
+    width: 100%;
+}
+
+.about-gallery marquee img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    margin: 10px;
+    border: 2px solid #b58a42;
+}
+
+
+.register-page {
+    height: auto;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #f5f0fa;
+    text-align: center;
+}
+
+
+.register-page form {
+    width: 600px;
+    margin: auto;
+    text-align: left;
+}
+
+
+.register-page fieldset {
+    background-color: white;
+    border: 2px solid #b58a42;
+    border-radius: 10px;
+    padding: 25px 30px;
+    margin-bottom: 25px;
+}
+
+.register-page label {
+    display: block;
+    color: #333;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.register-page input,
+.register-page select,
+.register-page textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    box-sizing: border-box;
+    background-color: #fafafa;
+}
+
+.register-page input[type="submit"] {
+    display: block;
+    width: 200px;
+    margin: 30px auto 10px;
+    background-color: #4b2675;
+    color: white;
+    border: 2px solid #b58a42;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.register-page input[type="submit"]:hover {
+    background-color: #b58a42;
+    color: #4b2675;
+}
+
